@@ -1,0 +1,336 @@
+{
+  "revision": "blender-modern-7",
+  "verified_at": "2026-10-19",
+  "author": "ShawnSiao",
+  "license": "MIT",
+  "precision": "dimensionless architectural study; not a survey or photogrammetric reconstruction",
+  "sources": [
+    {
+      "id": "M1",
+      "url": "https://www.archiposition.com/items/20201120115613",
+      "supports": [
+        "steel framing and square sloping base",
+        "porcelain fragment cladding and panel seams",
+        "visible glass panels and connections",
+        "perforated metal soffits, column base plates and small glazing fasteners visible in corridor photographs",
+        "layered glazing, horizontal joints and folded metal edges",
+        "slimmer posts, rail height, point clamps and exposed flange proportions checked against the M1 corridor and facade photographs",
+        "translucent granular inner enclosure distinct from the clear outer laminated glass",
+        "sharp bounded green/ochre/red art-glass regions with fine stipple and clear unprinted glass",
+        "dark coated structural webs, separate reflective point fittings and visible connector stacks"
+      ],
+      "verification": "design-author supplied article, corridor and facade close-ups re-inspected in browser on 2026-10-18",
+      "limits": "No measured cladding layout, optical constants or connection dimensions; photos not redistributed"
+    },
+    {
+      "id": "M2",
+      "url": "https://news.seu.edu.cn/2015/1217/c5541a138701/page.htm",
+      "supports": [
+        "steel and glass construction",
+        "eight directions of art-glass wings",
+        "fired color rather than surface paint"
+      ],
+      "verification": "Southeast University republication of a Yangtse Evening Post interview with project architect Ma Xiaodong, 2015-12-17; rechecked 2026-10-18",
+      "limits": "This interview does not establish glass iron content, the complete lamination process, optical constants or connection dimensions."
+    },
+    {
+      "id": "H2",
+      "url": "https://www.dpm.org.cn/lemmas/244848.html",
+      "supports": [
+        "white porcelain exterior",
+        "multicolored glazed eaves",
+        "nine iron spire rings",
+        "gilded seat and golden finial",
+        "eight iron chains"
+      ],
+      "verification": "Palace Museum entry",
+      "limits": "Does not establish exact measured height, small ornaments, chain nodes or surviving original color"
+    },
+    {
+      "id": "H3",
+      "url": "https://commons.wikimedia.org/wiki/File:Porcelain_Tower_of_Nanking_Model.jpg",
+      "supports": [
+        "later-model roof profiles, amber/yellow roof surfaces and green ridges"
+      ],
+      "verification": "existing licensed photograph of the 1915 model inspected",
+      "limits": "A later model is not direct evidence of Ming-period paint or glaze color; reference photograph is not bundled"
+    },
+    {
+      "id": "H6",
+      "url": "https://www.metmuseum.org/art/collection/search/46091",
+      "supports": [
+        "surviving polychrome glazed stoneware",
+        "uneven specular highlights and relief depth on object 79.2.790"
+      ],
+      "verification": "museum record and full museum photograph inspected in the browser",
+      "limits": "Used to study ceramic response; no artifact photograph is mapped onto arbitrary tower locations, and surviving damage is not repeated across the building"
+    },
+    {
+      "id": "H8",
+      "url": "https://www.nbs.cn/news/5/202509/t20250922_765405.html",
+      "supports": [
+        "1915 Tushanwan model is made of wood",
+        "later exhibition-model reference is distinct from the original ceramic building"
+      ],
+      "verification": "Nanjing broadcaster report; exhibition and visitor photographs cross-checked",
+      "limits": "Painted wood and exhibition lighting are not original glaze measurements; exact tile courses and joints remain study parameters"
+    },
+    {
+      "id": "H9",
+      "url": "https://vr.njmuseum.org.cn/index.html",
+      "supports": [
+        "museum-held glazed arch and ceramic wall units",
+        "layered arch mouldings and modular ceramic construction"
+      ],
+      "verification": "museum digital collection and public visitor photographs inspected",
+      "limits": "Moulding profiles, door depth, bevel widths and module sizes are original approximations; missing figurative relief is omitted"
+    },
+    {
+      "id": "M6",
+      "url": "https://commons.wikimedia.org/wiki/File:重建的大报恩寺琉璃塔.jpg",
+      "supports": [
+        "recent full-tower silhouette and external stair relationship"
+      ],
+      "verification": "own-work photograph by Lhzss8, EXIF capture date 2026-02-08; source record and full image inspected on 2026-10-18. Existing original photo re-inspected on 2026-10-19 for the sloping roof and light-catching finial; no new dimensions inferred.",
+      "limits": "night lighting does not determine daytime material color; photo is not a measured drawing"
+    },
+    {
+      "id": "M7",
+      "url": "https://commons.wikimedia.org/wiki/File:大报恩寺遗址公园,_2025-10-24_16.jpg",
+      "supports": [
+        "visible historical architectural image fragments within modern wings",
+        "fired-image regions separated from transparent glass and metal supports"
+      ],
+      "verification": "Siyuwj own-work photograph, captured 2025-10-24, CC BY-SA 4.0; original file and license inspected 2026-10-18",
+      "limits": "One lower-wing fragment is reused as a material study, not a verified image for every pane. Source photograph is not bundled; derived texture retains CC BY-SA 4.0."
+    },
+    {
+      "id": "M8",
+      "url": "https://www.seu.edu.cn/2015/1217/c124a138730/page.htm",
+      "supports": [
+        "outer projecting wings enclosed by ultra-clear glass",
+        "inner-side glass etching, hand glazing, firing and laminated assembly"
+      ],
+      "verification": "Southeast University republication, 2015-12-17; process paragraph rechecked 2026-10-18",
+      "limits": "Reported process does not establish artwork registration, pane thickness, measured optical constants or the presence of surviving historic physical components between the panes."
+    },
+    {
+      "id": "M9",
+      "url": "https://www.mct.gov.cn/whzx/qgwhxxlb/js/202401/t20240102_950610.htm",
+      "supports": [
+        "contemporary tower light displays and changing combinations"
+      ],
+      "verification": "Ministry of Culture and Tourism republication of Jiangsu culture report, 2024-01-02; checked 2026-10-18",
+      "limits": "Does not document the current programme or supply reusable projection artwork."
+    },
+    {
+      "id": "V1",
+      "url": "https://www.xiaohongshu.com/explore/6ac24295000000000201037a",
+      "supports": [
+        "observed per-story lighting, coloured light, moving beams, foreground lanterns and historical imagery projected over the modern tower"
+      ],
+      "verification": "User-supplied video by 明朗少女上班ing, duration 03:22; key phases inspected directly in browser on 2026-10-18",
+      "limits": "Visual reference only; no footage, music or projection artwork redistributed. The Web sequence is original choreography, not a replica of the site programme."
+    },
+    {
+      "id": "V2",
+      "url": "https://www.xiaohongshu.com/explore/6ac064b4000000001a026b5e",
+      "supports": [
+        "observed saturated colored light on glass wings, distinct dark structure, moving facade imagery and gradual transitions"
+      ],
+      "verification": "User-supplied video by Joy的joejoe, title 朋友说我拍的像AI的, duration 09:34; sampled in browser on 2026-10-18 at approximately 02:46, 03:34, 04:47, 05:02 and 07:38. Not a continuous full-video or audio analysis. Re-inspected on 2026-10-19 at approximately 02:47 and in playback from 04:49: dark floor structure, different illumination on glass planes and exposed finial highlights. This revision sampled 04:47 and 05:44 in the browser: dark structure separates illuminated glazing and colored eave imagery; finial reflections stay localized. This was not a continuous full-video review.",
+      "limits": "Visual reference only. No programme, historical claim, photo, footage, sound or projection artwork copied."
+    }
+  ],
+  "implementation": {
+    "geometry": "geometry.js",
+    "surfaces": "surfaces.js",
+    "authoring": "scripts/blender/build_baoen.py",
+    "input_exporter": "scripts/export-baoen.mjs",
+    "blender_version": "4.5.14 LTS",
+    "web_color_input": "sRGB palette converted once to Linear-sRGB",
+    "orientation": "Web Y-up; Blender Z-up; GLB Y-up",
+    "normalization": "tower visual height 12; not matching physical elevations",
+    "lighting": "original Baoen gallery reflection panels and era-specific key/fill palettes; illustrative, not site lighting or a sun-position simulation",
+    "web_assets": "procedural mesh and baked PNGs; GLB and blend authoring outputs remain outside source",
+    "presentation": "presentation.ts: Baoen-specific composition and light direction; not a template for every Nanjing landmark",
+    "ceramic_detail": "separate lapped barrel tiles, modeled eave thickness, beveled white ceramic units, matte recessed joints, deep arch reveals and inset panels; no unverified glass windows or figurative relief",
+    "ceramic_finish": "original seamless Blender glaze-pooling color, roughness and micro-normal maps; no photographic texture, invented cracks or arbitrary weathering",
+    "modern_detail": "split laminated panes, thin green cut edges, dark contact pads, rectangular clamp plates with washers and caps, short rectangular support bars connected to the frame; per-pane full-height metal mullions removed; construction sizes remain unmeasured study parameters",
+    "modern_enamel": "Licensed M7 photographed architectural image fragment, projectively resampled and masked, in a separate inner laminate on floors 1–8. No invented plants, generic repeating motifs, AI completion or new historical details. Ninth-floor and inner-wall artwork remain omitted.",
+    "modern_metal": "Dark coated framing, brushed fittings and the satin finial use separate profiles. The finial retains its silhouette and ring detail, uses roughness 0.62 without a multiplying roughness map, weak directional grain and broad finite-source reflections. M6 and V2 inform visible finish only; alloy, roughness and lighting are unmeasured visual approximations.",
+    "modern_glazing": "Clear outer carriers retain angular Web thin-sheet coverage, green edges and a separate specular lobe; roughness is 0.065. The licensed M7 fragment remains on a rougher inner laminate. During the night study the recessed receiver carries the primary Ming elevation; faint light on outer panes avoids duplicate arches on every sheet. Inner folded panels use a common planar registration. Optical constants and pane layout remain approximations.",
+    "night_show": "Original 48-second four-chapter light study; V1 and V2 are visual references only. No site footage, audio or projection artwork is bundled. Nine floors retain eight facade and eight wing-side captures each, resolved through a temporary 2x target into a cached 2048x3456 atlas. RGB preserves study colors; alpha holds roof membership and approximate depth. A bounded depth lookup complements nine new transparent eave-relief meshes generated lazily from the project-owned low-detail historic roofs, excluding bells, walls, base and finial. Existing tile, ridge and soffit geometry is registered inside the modern envelope; corner tips occupy the space between projecting wings. Transformed surface normals and depth testing preserve surface relief and opaque steel occlusion, with view-dependent far-side attenuation. The relief draws before clear glass. It depicts light, not ancient physical fabric in real laminated glass. The ninth-floor wall, wings and roof retain separate height correspondence. Clear carriers preserve independent specular response; inner imagery supplies the primary readable facade. Coated steel, fittings and the satin crown receive physical lights rather than historical image texture. Quintic bottom-up reveal is followed by two gentle visibility exchanges, never fully clearing the Ming image; seconds 43-48 settle into a held 76-percent union. Seeking the final chapter lands on that held frame. Manual brightness remains exact, including zero. Eighteen original lanterns retain deterministic rising and swaying paths. Cached HDR targets feed a single tone mapping. Exit restores original material and camera state; re-entry reuses atlas and eave geometry. Historic base geometry and licensed fired-image fragments are unchanged. All registration, light relief, finish and choreography are artistic studies, not surveyed calibration or historical reconstruction. The original AI-assisted blue/cyan Glass Caustics bitmap remains contemporary light art."
+  },
+  "textures": [
+    {
+      "file": "textures/grain-normal.png",
+      "sha256": "b9a7f82b251d6aed7e5169be32c54c350f507e4935d138752513871ca64aa1ca",
+      "bytes": 470782,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "Non-Color",
+      "origin": "original Blender procedural bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/grain-roughness.png",
+      "sha256": "7abe33b3d50f9dcb74ce534f54ec3b942541919816cadf44c91ed9bbb8db54a3",
+      "bytes": 229307,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "Non-Color",
+      "origin": "original Blender procedural bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/mosaic-color.png",
+      "sha256": "0f88db7ac1789814cfb624c20c8a2095df797439eecd21ef40afdbeab8f36613",
+      "bytes": 298850,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "sRGB",
+      "origin": "original Blender procedural bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/mosaic-normal.png",
+      "sha256": "10e75cbc0e180f3e78c3c362e4f256b1b5b5842f6f45487cfe5f0a395ecdc853",
+      "bytes": 307357,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "Non-Color",
+      "origin": "original Blender procedural bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/ceramic-color.png",
+      "sha256": "440ea8336c16ba3da12ea16996db78012af0ed8da220e47e1191b95e2231a273",
+      "bytes": 87860,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "sRGB",
+      "origin": "original periodic Blender ceramic glaze bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/ceramic-normal.png",
+      "sha256": "04f488a25a2ef98727323adca5c16892c0eda558b9c6e1356f7311763add97d3",
+      "bytes": 518976,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "Non-Color",
+      "origin": "original periodic Blender ceramic glaze bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/ceramic-roughness.png",
+      "sha256": "41f46b2fc73ba50060a5fb707a8ef8169a9c50ed85f338f9c5fb9481d67c7cb3",
+      "bytes": 169535,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "Non-Color",
+      "origin": "original periodic Blender ceramic glaze bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/metal-perforation.png",
+      "sha256": "332bd0117caba0fe3fd21cc97175fa44dc477281dc46be77331c7dc50a1385d3",
+      "bytes": 9259,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "Non-Color",
+      "origin": "original Blender circular perforation mask; not a photographed or measured soffit",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/metal-roughness.png",
+      "sha256": "de092821cf0dafb68c507da0d3c64d83724572f1dedccc4103d554ff9b64da3c",
+      "bytes": 18224,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "Non-Color",
+      "origin": "original directional manufactured-metal roughness bake",
+      "license": "MIT",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/artglass-fragment.png",
+      "sha256": "4365dd13ce7a3b62d544d703b7a26ca91c355303d6eae25743a58d5d0da00c0e",
+      "bytes": 88370,
+      "dimensions": [
+        512,
+        512
+      ],
+      "color_space": "sRGB",
+      "origin": "M7 licensed photographic fragment, projective resampling and region/background/hardware masks; see artglass-sample.json",
+      "author": "Siyuwj",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/glass-caustics.webp",
+      "sha256": "6d80ae8420c214d22ec08611479d484525fd1d13b8d0374ffefd9ac24f9f9bc0",
+      "bytes": 67096,
+      "dimensions": [
+        512,
+        768
+      ],
+      "color_space": "sRGB",
+      "origin": "Original abstract light art generated with the built-in OpenAI imagegen tool on 2026-10-18; downsampled from 1024×1536 and WebP encoded for the viewer. No reference photograph or show artwork supplied to generation.",
+      "license": "MIT",
+      "ai_generated": true,
+      "not_a_scan": true,
+      "historical_evidence": false,
+      "use": "Modern-light transition only, separate from the photographic art-glass layer and model-derived Ming projection",
+      "generation_prompt": "Use case: stylized-concept. Asset type: original luminous projection artwork texture for Nanjing Atlas, a digital Baoen glass tower night journey. Generate a flat vertically oriented light-map bitmap, portrait aspect ratio about 2:3, NOT an image of a building and NOT a mockup. Theme: abstract light passing through glazed glass, flowing in layered blue and cyan translucent bands with a little jade green and tiny warm amber glints. Restrained sophisticated nocturnal art direction: deep nearly black navy negative space, broad soft luminous folds, fine caustic filaments within the folds, clear dark gaps and a few isolated gold light specks. Like a slow upward flow of refracted light, not neon outlines, not a full opaque colorful wallpaper. Colors should be distinct and saturated where illuminated; around 55 percent of the texture remains dark to preserve view-through glazing when projected. Broad features visible even on narrow glass panels; avoid dense busy details. All four edges fade almost completely to black for seamless masked projection. Flat artwork filling the image, no perspective, no tower, no architecture, no people, no historic motifs, no dragons, no lettering, no text, no watermark. This is explicitly contemporary original light art, not reconstructed historical decoration. The bitmap will be blended additively over existing three-dimensional glass architecture."
+    }
+  ],
+  "web_rendering": "Clear carriers use angular alpha coverage. The inner image layer uses a licensed RGBA photographic fragment and partial transmission. Blender uses shared material and image data. Values are unmeasured visual studies.",
+  "decoration": {
+    "status": "photo-sampled-study",
+    "source": "M7",
+    "process_source": "M8",
+    "sample_manifest": "artglass-sample.json",
+    "procedural_substitute": false,
+    "ai_completion": false,
+    "applies_to": [
+      "modern art-glass wings, floors 1–8"
+    ],
+    "still_omitted": [
+      "ninth-floor wing artwork",
+      "inner-enclosure artwork"
+    ],
+    "reason": "One visible photographed architectural fragment is restored in the laminate. It is reused as a material sample, not asserted as original artwork for each pane.",
+    "reference_photographs_bundled": false,
+    "derived_texture_license": "CC-BY-SA-4.0"
+  },
+  "night_revision": "layered-union-2026-10-19"
+}

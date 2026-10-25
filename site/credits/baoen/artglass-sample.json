@@ -1,0 +1,18 @@
+{
+  "sourceId": "M7",
+  "source": "https://commons.wikimedia.org/wiki/File:大报恩寺遗址公园,_2025-10-24_16.jpg",
+  "author": "Siyuwj",
+  "captured_at": "2025-10-24",
+  "verified_at": "2026-10-18",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_sha1": "c54ba7035e7b05f1f461cf7c73a66dee5f194751",
+  "source_dimensions": [4016, 6016],
+  "source_quad_top_left_clockwise": [[1225, 3206], [1419, 3201], [1399, 3325], [1205, 3307]],
+  "source_mask": [[1245, 3233], [1262, 3218], [1272, 3228], [1277, 3213], [1290, 3207], [1305, 3219], [1323, 3212], [1355, 3224], [1365, 3218], [1416, 3221], [1407, 3263], [1400, 3299], [1388, 3320], [1350, 3314], [1335, 3322], [1314, 3314], [1260, 3307], [1230, 3290], [1224, 3254]],
+  "texture_coverage_uv": [0.02, 0.10, 0.98, 0.43],
+  "dimensions": [512, 512],
+  "status": "photo-sampled-study",
+  "modifications": "Projective resampling of one visible architectural image fragment; manual region mask and blue-background matte; transparent elsewhere. No AI fill, redrawn ornament or sharpening.",
+  "limits": "One photographed fragment is reused on floors 1–8 as a material study. Individual wing artwork, elevations, orientation and optical density are not a verified pane schedule. Ninth-floor and inner-wall artwork remain omitted."
+}

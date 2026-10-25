@@ -1,0 +1,37 @@
+{
+  "captured_at": "2026-10-18",
+  "files": [
+    {
+      "repository": "ShawnSiao/siao-xhs-tools",
+      "source_path": "tools/baoen-temple/app/assets/profiles.js",
+      "sha256": "28d30c8c7cd53f33ddca5e6a9a48776860217723bc7514ec82215097bac6818c",
+      "license": "MIT",
+      "author": "ShawnSiao",
+      "file": "profiles.js",
+      "scale": "dimensionless proportional architectural study",
+      "source_status": "untracked working file captured for this migration"
+    },
+    {
+      "repository": "ShawnSiao/siao-xhs-tools",
+      "source_path": "tools/baoen-temple/app/assets/ninth-study.js",
+      "sha256": "9ada90774a5964f0baba2732b850b08325e3a2afc4409e70c9ea9bbadbc66790",
+      "license": "MIT",
+      "author": "ShawnSiao",
+      "file": "ninth-study.js",
+      "scale": "dimensionless proportional architectural study",
+      "source_status": "untracked working file captured for this migration"
+    },
+    {
+      "repository": "ShawnSiao/siao-xhs-tools",
+      "source_path": "tools/baoen-temple/app/assets/geometry.js",
+      "sha256": "39ebb6f76ce671e525c39da0d318577d3bf9ea538188fd4fa8b9bfffaba20b65",
+      "license": "MIT",
+      "author": "ShawnSiao",
+      "file": "geometry.js",
+      "scale": "dimensionless proportional architectural study",
+      "source_status": "untracked working file captured for this migration"
+    }
+  ],
+  "commit_does_not_identify_untracked_files": true,
+  "source_commit": "eebcb94319997e47b9ff78104fead03c6bfc0f0c"
+}

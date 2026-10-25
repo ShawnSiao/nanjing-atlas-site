@@ -1,0 +1,357 @@
+{
+  "sceneId": "xuanwu-landscape",
+  "sourceRevision": "2026-10-19.2",
+  "verifiedAt": "2026-10-19",
+  "translationStatus": {
+    "en": {
+      "sourceRevision": "2026-10-19.2",
+      "status": "translated; editorial review pending"
+    }
+  },
+  "scope": "Contemporary geographic landscape study; no measured architectural reconstruction or verified walking route",
+  "geography": {
+    "file": "geography.json",
+    "author": "OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/relation/2138994",
+    "license": "ODbL-1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "snapshotTimestamp": "2026-10-19T06:42:09Z",
+    "snapshots": {
+      "osm-raw.json": "3552602aea54c4c7b9467dc5509314ddcac1bec330e899ffc00377435d6ac500",
+      "osm-details.json": "c9900f34781c597958f89782dfe58e013e1f85c9366f43d3ad8ff702b8bd6f36"
+    },
+    "crs": "EPSG:4326",
+    "originWgs84": [
+      118.792,
+      32.0745
+    ],
+    "units": "metres",
+    "projection": "Local equirectangular; R=6371008.8 m; cos(origin latitude). Not a surveyed geodetic model.",
+    "axes": "x=east, y=north; Web maps north to -Z; vertical is a schematic relative height",
+    "modifications": "WGS84 coordinates projected to a local metric plane; rounding to 0.01 m is serialization precision, not surveyed accuracy. Paths clipped to park boundary. No shoreline simplification.",
+    "coverage": {
+      "mainIslands": 5,
+      "otherIslets": 2,
+      "pathWays": 217,
+      "buildingFootprints": 45,
+      "internalPonds": 4
+    },
+    "limits": "OSM may be incomplete or inaccurate. The park boundary is an extraction boundary, not an approved management boundary. Lingzhou geometry includes its attached causeway; polygon areas must not be presented as official island area figures."
+  },
+  "authoring": {
+    "codeAuthor": "Nanjing Atlas contributors; AI-assisted procedural modeling",
+    "codeLicense": "MIT",
+    "geographicGeometryLicense": "ODbL-1.0",
+    "vertical": "Water 0.3 m, island ground 3 m relative to an arbitrary origin. No elevation survey. Generic building bodies use 6 m assumed height.",
+    "architecture": "Nuona tower and Xuanwu Gate exterior forms were compared with licensed original photographs. Bonsai entrance references an existing 4000x3000 photograph. Lansheng and Wenji remain form studies based on park descriptions. All heights and components are unmeasured; mapped gate orientation follows the footprint. Exact identification of other building footprints remains unverified.",
+    "vegetation": "Deterministic original procedural trees; no tree inventory or live flowering data.",
+    "water": "Original procedural ripple normals in Web; procedural bump in Blender. Separate lighting and appearance.",
+    "reproduction": [
+      "node --experimental-strip-types scripts/export-xuanwu.mjs <model-directory>",
+      "blender --background --factory-startup --python scripts/blender/build_xuanwu.py -- <model-directory> --render <overview.png>"
+    ],
+    "positioning": "Five island outlines and their relative positions retained from OSM without simplification. Four internal water polygons restored as holes and pools. Guopu moved from [-455,170] to [-520,-18] using a visitor diagram and adjacent mapped pavilion cluster; it remains map-relative, not a surveyed identified monument. Other approximate nodes retain explicit qualifications."
+  },
+  "sources": [
+    {
+      "id": "huanzhou",
+      "title": {
+        "zh-CN": "景区官方 · 环洲",
+        "en": "Park authority · Huanzhou"
+      },
+      "url": "https://www.xuanwuhu.net/lyzn/lyzn.aspx?mtt=44",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "yingzhou",
+      "title": {
+        "zh-CN": "景区官方 · 樱洲",
+        "en": "Park authority · Yingzhou"
+      },
+      "url": "https://www.xuanwuhu.net/lyzn/lyzn.aspx?mtt=49",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "liangzhou",
+      "title": {
+        "zh-CN": "景区官方 · 梁洲与展馆",
+        "en": "Park authority · Liangzhou and its museums"
+      },
+      "url": "https://www.xuanwuhu.net/lyzn/lyzn.aspx?mtt=51",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "cuizhou",
+      "title": {
+        "zh-CN": "景区官方 · 翠洲",
+        "en": "Park authority · Cuizhou"
+      },
+      "url": "https://www.xuanwuhu.net/lyzn/lyzn.aspx?mtt=50",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "lingzhou",
+      "title": {
+        "zh-CN": "景区官方 · 菱洲",
+        "en": "Park authority · Lingzhou"
+      },
+      "url": "https://www.xuanwuhu.net/lyzn/lyzn.aspx?mtt=52",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "names",
+      "title": {
+        "zh-CN": "南京地方志 · 五洲改名记",
+        "en": "Nanjing local history office · Island names"
+      },
+      "url": "https://dfz.nanjing.gov.cn/gzdt/202610/t20261009_5922087.html",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "old-maps",
+      "title": {
+        "zh-CN": "南京地方志 · 老地图上的玄武湖",
+        "en": "Nanjing local history office · Historical maps"
+      },
+      "url": "https://dfz.nanjing.gov.cn/gzdt/202603/t20260303_5799227.html",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "museum",
+      "title": {
+        "zh-CN": "湖史馆官方折页",
+        "en": "Official Lake History Museum leaflet"
+      },
+      "url": "https://www.xuanwuhu.net/UploadFile/20250424070723.pdf",
+      "verifiedAt": "2026-10-19",
+      "access": "Public PDF located; indexed text available, direct binary download blocked by TLS in this session; not a complete local scan"
+    },
+    {
+      "id": "museum-page",
+      "title": {
+        "zh-CN": "景区官方 · 湖史馆展陈介绍",
+        "en": "Park authority · Lake History Museum exhibitions"
+      },
+      "url": "https://www.xuanwuhu.net/lyzn/detail2.aspx?id=270",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "archives",
+      "title": {
+        "zh-CN": "玄武区 · 明后湖黄册库",
+        "en": "Xuanwu District · Ming imperial archives"
+      },
+      "url": "https://www.xwzf.gov.cn/ztzl/szwl/xwhbj/202408/t20240821_4745874.html",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "guide",
+      "title": {
+        "zh-CN": "景区官方导游图",
+        "en": "Official visitor map"
+      },
+      "url": "https://www.xuanwuhu.net/UploadFile/20250930114958.pdf",
+      "verifiedAt": "2026-10-19",
+      "access": "Public PDF located; indexed text available, direct binary download blocked by TLS in this session; not a complete local scan"
+    },
+    {
+      "id": "osm",
+      "title": {
+        "zh-CN": "OpenStreetMap · 湖岸与五洲",
+        "en": "OpenStreetMap · Shoreline and islands"
+      },
+      "url": "https://www.openstreetmap.org/relation/2138994",
+      "verifiedAt": "2026-10-19",
+      "access": "Public text or structured map data reviewed"
+    },
+    {
+      "id": "wall",
+      "title": {
+        "zh-CN": "南京市 · 玄武门至解放门段城墙",
+        "en": "Nanjing · Xuanwu–Jiefang wall section"
+      },
+      "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202508/t20250826_5635731.html",
+      "verifiedAt": "2026-10-19",
+      "access": "Official text reviewed; no current opening-hours claim"
+    },
+    {
+      "id": "visitor-copy",
+      "title": {
+        "zh-CN": "导览图参考 · 2021 年转载",
+        "en": "Visitor-map reference · 2021 repost"
+      },
+      "url": "https://m.nj.bendibao.com/xiuxian/103094.shtm",
+      "verifiedAt": "2026-10-19",
+      "access": "Reposted visitor diagram for relative visual checking only; date of original edition not established; no survey accuracy or redistribution permission claimed"
+    },
+    {
+      "id": "wall-study",
+      "title": {
+        "zh-CN": "《工业建筑》· 城墙形制与保护研究",
+        "en": "Industrial Construction · Wall form and conservation"
+      },
+      "url": "https://castjournals.cast.org.cn/joweb/gyjz/CN/1276896896715190616",
+      "verifiedAt": "2026-10-19",
+      "access": "Primary research article text reviewed; single-arched Jiefang gate without a tower, three-arched Xuanwu gate and hipped-gable roof form corroborated. Survey dimensions described in the paper are not imported as point-specific model measurements.",
+      "doi": "10.3724/j.gyjzG26010801"
+    }
+  ],
+  "museumScope": "Public park and archival descriptions, local-history maps and official leaflet references. No licensed collection scans, architectural survey sheets or complete museum archive.",
+  "researchPhotos": [
+    {
+      "title": "File:20260803 Xuanwu Lake and Purple Mountain.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Purple_Mountain.jpg",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "sha256": "ccf0634628af1601471af590a315ce567770839f0823f09625621558fd50f148",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "distributed": true
+    },
+    {
+      "title": "File:Islands-in-Turtle-lake.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Islands-in-Turtle-lake.JPG",
+      "dimensions": [
+        3072,
+        2304
+      ],
+      "sha256": "959fe4c44f82e9abc704d10a7f6efca65b7bcc6ff1fe45805ee5acba1b95782a",
+      "author": "Not yet resolved; research only",
+      "license": "CC BY-SA 3.0",
+      "distributed": false
+    },
+    {
+      "title": "File:View of Xuanwu Lake from the city wall, Nanjing, Apr 2021.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Xuanwu_Lake_from_the_city_wall,_Nanjing,_Apr_2021.jpg",
+      "dimensions": [
+        4000,
+        2250
+      ],
+      "sha256": "332b407c1f3ab3d0b5efadf369ac73560c94efd82340c82e0daa7850a98933af",
+      "author": "HMGiovanniV",
+      "license": "CC BY-SA 4.0",
+      "distributed": false
+    },
+    {
+      "title": "File:玄武湖风光-樱洲岛 - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E6%AD%A6%E6%B9%96%E9%A3%8E%E5%85%89-%E6%A8%B1%E6%B4%B2%E5%B2%9B_-_panoramio.jpg",
+      "dimensions": [
+        3264,
+        2448
+      ],
+      "sha256": "647daa1ab451f1258d6aafb302466cd0d2d23392ef66ccaf051672e681800a16",
+      "author": "江上清风1961",
+      "license": "CC BY 3.0",
+      "distributed": false
+    },
+    {
+      "title": "File:玄武湖风光-菱洲岛 - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E6%AD%A6%E6%B9%96%E9%A3%8E%E5%85%89-%E8%8F%B1%E6%B4%B2%E5%B2%9B_-_panoramio.jpg",
+      "dimensions": [
+        3264,
+        2448
+      ],
+      "sha256": "494bd7407ce15855616555d48e579572dead22b4163ad301e83ea7a0113ac03d",
+      "author": "江上清风1961",
+      "license": "CC BY 3.0",
+      "distributed": false
+    },
+    {
+      "title": "File:金陵盆景园大门.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%99%B5%E7%9B%86%E6%99%AF%E5%9B%AD%E5%A4%A7%E9%97%A8.jpg",
+      "dimensions": [
+        4000,
+        3000
+      ],
+      "sha256": "ae535632fb81638b57eb97521b7d8f979a62abc96cc8ec8336f3a97a1c93fca3",
+      "author": "西安兵马俑",
+      "license": "CC BY-SA 4.0",
+      "distributed": false
+    },
+    {
+      "title": "Nuona Tower in Xuanwu Lake 01 2012-11",
+      "page": "https://commons.wikimedia.org/wiki/File:Nuona_Tower_in_Xuanwu_Lake_01_2012-11.JPG",
+      "dimensions": [
+        3240,
+        4320
+      ],
+      "sha256": "e6bee65ed2648179bef094e364a551ac997863c4c952a02664630bc3a99a6dc2",
+      "author": "猫猫的日记本",
+      "license": "CC-BY-SA-3.0",
+      "distributed": true
+    },
+    {
+      "title": "20260803 Xuanwu Gate, Nanjing City Wall 01",
+      "page": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Gate,_Nanjing_City_Wall_01.jpg",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "sha256": "2500ea0d269b1451d9a85b0f8173f674f019793894d19ec88759277daea42478",
+      "author": "Windmemories",
+      "license": "CC-BY-SA-4.0",
+      "distributed": true
+    }
+  ],
+  "distributedPhotographyManifest": "../media-manifest.json",
+  "shoreContext": {
+    "file": "shore-context.json",
+    "author": "OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "snapshotTimestamp": "2026-10-19T10:55:02Z",
+    "snapshotSha256": "b55ecab273eedbd3ba5d9700174dda2d7b4973d8d0b20020e0eec2a44f2b9e31",
+    "wallWays": [
+      "way/1375349638",
+      "way/1375349639",
+      "way/1375349640",
+      "way/1375349641",
+      "way/1375349642"
+    ],
+    "gateFootprints": [
+      "way/940335843",
+      "way/1061610836"
+    ],
+    "limits": "Gate markers use physical footprint centroids, not verified stair, ticket office or currently operating access points. Coarse OSM wall lines and gate footprints are separate records. Model wall segments retain all original vertices and interpolate through gate-centre and axis-end controls so openings connect; this local alignment is interpretive, not a survey. Height, wall thickness and gate massing are approximate."
+  },
+  "mapComparison": {
+    "geometricAuthority": "OpenStreetMap snapshot, not the illustrative visitor map",
+    "privateReferences": [
+      {
+        "file": "visitor-map-2021.png",
+        "url": "https://imgbdb3.bendibao.com/sl/600_0_/njbdb/xiuxian/20212/20/2021220090826_39091.png",
+        "sha256": "b3defdb96e911d1954c7f9c665411f18942440624d18b89c36b18bb55698f52f",
+        "use": "Private visual cross-check only; illustrative visitor map is not survey geometry; no redistribution permission established"
+      },
+      {
+        "file": "visitor-map-full.jpg",
+        "url": "https://n1-q.mafengwo.net/s18/M00/95/E5/CoUBYGAwyDiAAialAAcqREtZDAo787.jpg",
+        "sha256": "ce12e47e5397a26505d06b5cee28f8416871a4d88392ace0f30a6fd6c903ea92",
+        "use": "Private visual cross-check only; illustrative visitor map is not survey geometry; no redistribution permission established"
+      },
+      {
+        "file": "lotus-map-2021.png",
+        "url": "https://imgbdb3.bendibao.com/njbdb/xiuxian/20216/18/2021618115746_87574.png",
+        "sha256": "049454c8043407fcc29fbfbb6ef52b5ff566030d2a5109f4c8edf209d17a28f5",
+        "use": "Private visual cross-check only; illustrative visitor map is not survey geometry; no redistribution permission established"
+      }
+    ],
+    "findings": [
+      "Guopu visitor icon and adjacent pavilion footprints support a correction toward the western part of Huanzhou.",
+      "Nuona, Lansheng and the bonsai area agree at schematic map scale; precise placement and garden boundary remain unverified.",
+      "The Cuizhou diagram is distorted relative to the OSM shoreline, so diagram pixels were not used to relocate Liudong or reshape Cuizhou.",
+      "Official guide-map binary remains unavailable after TLS/connection failures; the private copies are not represented as the current official edition."
+    ]
+  }
+}

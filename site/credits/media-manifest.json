@@ -1,0 +1,78 @@
+{
+  "verified_at": "2026-10-19",
+  "assets": [
+    {
+      "file": "media/baoen-2026.jpg",
+      "author": "Lhzss8",
+      "title": "重建的大报恩寺琉璃塔",
+      "source": "https://commons.wikimedia.org/wiki/File:重建的大报恩寺琉璃塔.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/重建的大报恩寺琉璃塔.jpg",
+      "capture_date": "2026-02-08",
+      "capture_date_basis": "EXIF and photographer-supplied Commons record; not independently surveyed",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Wikimedia-generated 960px thumbnail, no creative edits. CSS object-fit changes displayed framing.",
+      "sha256": "0344ab7dbd4c005017f591346436279688deffffaeb55f514b6d47dd5b59b1da",
+      "bytes": 194187,
+      "dimensions": [
+        960,
+        1280
+      ],
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/重建的大报恩寺琉璃塔.jpg/960px-重建的大报恩寺琉璃塔.jpg"
+    },
+    {
+      "file": "media/xuanwu-2026.jpg",
+      "author": "Windmemories",
+      "title": "20260803 Xuanwu Lake and Purple Mountain",
+      "source": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Purple_Mountain.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/20260803_Xuanwu_Lake_and_Purple_Mountain.jpg",
+      "capture_date": "2026-08-03",
+      "capture_date_basis": "Photographer-supplied Commons metadata; not an independent field survey",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Unmodified original bytes; CSS object-fit crops the homepage display only.",
+      "sha256": "ccf0634628af1601471af590a315ce567770839f0823f09625621558fd50f148",
+      "bytes": 1285682,
+      "dimensions": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "file": "media/nuona-tower-2012.jpg",
+      "author": "猫猫的日记本",
+      "title": "Nuona Tower in Xuanwu Lake 01 2012-11",
+      "source": "https://commons.wikimedia.org/wiki/File:Nuona_Tower_in_Xuanwu_Lake_01_2012-11.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Nuona_Tower_in_Xuanwu_Lake_01_2012-11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "capture_date": "2012-11-24",
+      "capture_date_basis": "Photographer-supplied Commons metadata; not an independent field survey",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "Unmodified original bytes; displayed as a photographic reference.",
+      "sha256": "e6bee65ed2648179bef094e364a551ac997863c4c952a02664630bc3a99a6dc2",
+      "bytes": 2156587,
+      "dimensions": [
+        3240,
+        4320
+      ]
+    },
+    {
+      "file": "media/xuanwu-gate-2026.jpg",
+      "author": "Windmemories",
+      "title": "20260803 Xuanwu Gate, Nanjing City Wall 01",
+      "source": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Gate,_Nanjing_City_Wall_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/20260803_Xuanwu_Gate%2C_Nanjing_City_Wall_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "capture_date": "2026-08-03",
+      "capture_date_basis": "Photographer-supplied Commons metadata; not an independent field survey",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Unmodified original bytes; displayed as a photographic reference.",
+      "sha256": "2500ea0d269b1451d9a85b0f8173f674f019793894d19ec88759277daea42478",
+      "bytes": 1915300,
+      "dimensions": [
+        1800,
+        1200
+      ]
+    }
+  ]
+}
