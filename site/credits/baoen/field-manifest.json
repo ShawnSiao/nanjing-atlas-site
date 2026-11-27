@@ -1,0 +1,277 @@
+{
+  "revision": "field-20261031",
+  "reviewed_at": "2026-11-02",
+  "origin": "User-supplied field photographs and video, filenames retained for traceability",
+  "inventory": {
+    "photographs": 72,
+    "videos": 5,
+    "video_seconds": 788.279124
+  },
+  "asset_policy": "Reference originals remain outside Git. This record contains observations and hashes, not a license grant to redistribute the photographs or museum media.",
+  "precision": "Dimensionless photo-assisted proportion study; sparse registration aids the two-face display fit, not a measured survey, dense scan or complete photogrammetric reconstruction",
+  "sources": {
+    "F31-M": {
+      "kind": "present-day building photographs",
+      "files": [
+        {
+          "name": "IMG_20261031_164259.jpg",
+          "sha256": "9fe7e3d52807770fe9fc1315d2b2b4ec7d4627d2ada7ed9fe624531dd6941045"
+        },
+        {
+          "name": "IMG_20261031_155237.jpg",
+          "sha256": "ae8691561db475e41232cfdd5a3e24ef50b49f0fe2e4aea9a477c706a4e89dfc"
+        },
+        {
+          "name": "IMG_20261031_155242.jpg",
+          "sha256": "3eefad353f5d1d3e4b67349ce4ee41153c11208a84d0499d8503b7c236b5740b"
+        },
+        {
+          "name": "IMG_20261031_155248.jpg",
+          "sha256": "7e97cebb56e6497618fef7a7c77cd00c15e7b624128810738a2c234713c032a1"
+        },
+        {
+          "name": "IMG_20261031_164752.jpg",
+          "sha256": "8d0bb7a89aa389c9cdde9ce7950eb24f0aa70957752ca639036a22e44e841560"
+        },
+        {
+          "name": "IMG_20261031_170102.jpg",
+          "sha256": "ecbdf4e8edb4fc37dad4c238ef0d04e47c0b59ee78f98300c5b3b7dce4f9c6cb"
+        },
+        {
+          "name": "IMG_20261031_170220.jpg",
+          "sha256": "d930681b66e3763069e66ee43dfd5c7af2d97568a7e4546e24b113e1fb9b5762"
+        }
+      ],
+      "supports": [
+        "Stepped roof with vertical glazed risers and horizontal returns",
+        "Open crown rings, wider pierced drum, cap and needle",
+        "Dark steel trusses behind reflective glazing; separate clear carrier, joints and printed architectural fragments",
+        "Separated truss chords, diagonal web members and cylindrical node ends visible in interior views",
+        "Long tapered metal element at the roof center, observed without inferring its structural function",
+        "Roof flare, ring bulge and seat/drum width relationships visually fitted to IMG_20261031_155248.jpg",
+        "Projecting upper perimeter with a short glazed edge, deep dark soffit and exposed supporting beams below the stepped roof",
+        "Repeating lower tall glazing, projecting middle structural edges and short upper glass rails with open space above; narrow pane divisions and separate pad / spacer / clip layers",
+        "Lower horizontal colonnade and upper green upstand visible within the projecting art-glass wing",
+        "Slender intermediate rod, localized sleeves and separate transparent leaves; not a continuous outer-edge mullion",
+        "Inner broad architectural imagery contains a crown band and an arch-shaped clear opening, distinct from the outer wing pair",
+        "170102/170220 closeups resolve capped large cylindrical connections, a stepped wrap, curved beam-end contact and triangular root plates; small suspended reflector fixtures are visually distinct and not added as structural nodes",
+        "Exterior155248 and interior170102/170220 distinguish sky reflection on the roof from readable steel behind glazing; the observed image classes guide separate interface and volume-absorption studies"
+      ],
+      "limits": [
+        "No measured dimensions, pane optical constants or per-pane artwork registration",
+        "Upper perimeter sections, pane divisions and support spacing are visual approximations; no roof access or structural function is inferred",
+        "The repeated six-column facade schedule and band ratios fit visible field views, not a verified per-face pane schedule or proof of additional interior storeys",
+        "Drum openwork simplified to carrier geometry; ornament not reconstructed",
+        "Truss spacing, node dimensions and repeated arrangement are visual fits, not structural drawings",
+        "Roof/crown proportions use approximate manual image correspondences with an uncertain camera; no recovered engineering dimensions",
+        "Image classes and support relationships visible; exact per-pane artwork, hidden images behind hardware, ply thickness, rod count/section and joint schedule are not measured",
+        "Folded clear-ply depth and optical finish are unmeasured studies; repeated partial-image candidates were rejected and inner artwork remains omitted",
+        "Only the existing eight knee positions are detailed. Capped-cylinder function, engineering sections, exact truss schedule and secondary node/fixture placement remain unverified; no bolt pattern or construction performance is inferred.",
+        "Roof optical thickness, attenuation distance/transmittance and microfacet roughness are uncalibrated appearance controls. Clear roof-shell geometry is retained; the same lights and cameras are used for comparisons, not a recovered site illumination or spectral material measurement."
+      ]
+    },
+    "F31-H": {
+      "kind": "museum exhibit model photographs and video",
+      "files": [
+        {
+          "name": "IMG_20261031_172843.jpg",
+          "sha256": "3bb7169826787b74ee2e8b2fced9070b1b583da5610f6ed0c494b6ca8f8a4a22"
+        },
+        {
+          "name": "IMG_20261031_172857.jpg",
+          "sha256": "ca9c031bd1cffd9f4bf49dc0c99e9d3ca7e41eab51b74614cb7ced79249cce12"
+        },
+        {
+          "name": "IMG_20261031_173001.jpg",
+          "sha256": "52c2b9acd4e611c9c7fc42fe71e350cdc7d276ca81fd165f466ddcfb39f2383a"
+        },
+        {
+          "name": "IMG_20261031_173028.jpg",
+          "sha256": "c2d4a3e2def526fff8eab0e7078798dcb9bdc7485c4d7f69ca39021cd52ea682"
+        },
+        {
+          "name": "IMG_20261031_172946.jpg",
+          "sha256": "c04a28e2dd4f3d933be37b321cd3a272d59913d54c35bfe86ef468ee4173e57d"
+        },
+        {
+          "name": "VID_20261031_173210.mp4",
+          "sha256": "03545703c6a4631d5af6565aa1232815ddc33e491b8d97ccecd4d2a8b5305f77"
+        },
+        {
+          "name": "IMG_20261031_172821.jpg",
+          "sha256": "5f7949129a4c7dfad4e607bdee21bac9713b349a1169ac4417bfc01e02ed239c"
+        },
+        {
+          "name": "IMG_20261031_173118.jpg",
+          "sha256": "c0e339d9543b6f0c9eeca9f4f13976f4df584ead1e594dea3fafbcbed120ec53"
+        },
+        {
+          "name": "IMG_20261031_173149.jpg",
+          "sha256": "fdd604c0014d18fc7bdf94b65b2ccd0566b703942d1aa93e038ba14ee8317c41"
+        },
+        {
+          "name": "IMG_20261031_172915.jpg",
+          "sha256": "598cc83d7b6fd3a086c3164794939df9e292aa7c62b938f33bfdaa963bd5750c"
+        }
+      ],
+      "supports": [
+        "Yellow concave roof pans under narrower convex covers, with green tile-end lips",
+        "Pale green rectangular open balustrades",
+        "Dark fascia with pale inverted triangular plaques; layered arch reveals",
+        "Ridge-terminal silhouette and three broad neck folds traced from the oblique exhibit photograph and inflated into a closed volume",
+        "Side eyes and a small flared bell suspended on short open links beneath the terminal",
+        "Two stair flights with an intermediate landing, a narrower inset upper flight and shaped lower parapets",
+        "A taller central arch lobe, two lower shoulders and several stepped reveal courses",
+        "Five visible inverted-shield painted motifs in IMG_20261031_173001 are sampled with photographer authorization; curved shield edges and shallow side thickness are retained",
+        "Separate lower and upper roof courses around a recessed opaque dark band on the ground story, with projecting mouldings, corner stiles and suspended bells",
+        "Pale plinth parapets flank open inset entry stairs; the green upper-story gallery railing is not repeated across the ground entrances",
+        "Repeated eave curves and terrace-edge joints in two registered photographs guide independent roof/terrace elevations and narrower upper-story radii; a third photograph is held out for edge checks",
+        "The historic cap rises to a flared green cup; the dark ring stack bulges through the middle, with close ring spacing and a shorter exposed needle",
+        "The front ground entrance rises close to the lower eave, flanked by two groups of tall painted panels and maroon posts with pale feet",
+        "Three identifiable ground-wall paintings are sampled separately; consecutive solid painted faces in the right-side views contradict a generic alternating-door exhibit facade",
+        "Each visible pale plinth side is a single broad board with two long recessed painted registers, rather than three little panels",
+        "Round tapered parapet posts have a waisted collar and low domed cap with a wide rim; the lower shaped cheek joins the landing post below its cap",
+        "Solid sloping landing-wing boards connect the lower landing posts to the inner entry-gate posts",
+        "Four authorized photographic register samples are assigned only to the two identifiable parapet faces in 172857 and 172915",
+        "172915 and the full-span 173210 video frame sequence resolve three lower plinth courses, a separate rectilinear upper joint band and an inward-sloping pale intermediate ledger",
+        "Authorized plinth crops preserve observed wear on a continuous vertical front and a separate chamfer, plus two upper joint bands. Visible corner traces guide a taller vertical ledger front, a narrower upper setback and a projecting cap; these are relative appearance controls. Separate source-plane samples share the same observed crease and the front remains continuous across the lower brick field."
+      ],
+      "limits": [
+        "Later exhibit model, not the original Ming building",
+        "Plinth joints are modeled on observed facets 0, 1, 2 and 7 only. Widths, recess and bevel depths, palette and hidden return schedule remain visual studies; this does not establish original Ming masonry or its construction method. Video work is timestamped frame analysis, not full playback or audio review.",
+        "Only the vertical front/chamfer on identified facet 7 and upper bands on facets 0 and 7 receive these photographic samples. The full oblique lower field/ledge are cut by the source frame and remain plain. Source illumination is retained, not de-lit; relative heights/radii, corner picks and seam paths are appearance fits, not camera calibration or surveyed geometry, and incision depths are unmeasured. No normal or height field is inferred from image brightness.",
+        "Photographic illumination and aging affect perceived color",
+        "Figurative paintings, small intermediate figures, fine ridge-terminal carving not replicated",
+        "Tile schedule, carving depth and chain-link count are photo-fitted study parameters, not measured construction data",
+        "Ridge-terminal silhouette is perspective-fitted, not orthographically measured; its unseen opposite side is mirrored",
+        "Stair rise/run, tread counts, plinth notch and normalized arch controls are photo-fitted; no surveyed masonry or original Ming doorway dimensions are established",
+        "Five sampled shield motifs repeat as a material study, not a verified per-face or per-floor schedule; matte paint response and profile are photo-fitted. See exhibit-frieze-sample.json.",
+        "Rounded independent roof/terrace controls and slender gallery sections are photo-fitted to a later exhibit. Selected eave-edge comparisons do not establish unseen geometry, complete accuracy or original Ming construction sizes.",
+        "The cap/cup/ring/ball heights use two photographic axis projections. Fine cup ornament, exact ring sections, internal fastening and chain-link construction remain unmeasured studies; nine rings are retained from H2.",
+        "The front notched sill supports the facade beside the observed stair without supplying an unseen interior.",
+        "The one observed front entrance belongs to the later exhibit study. Unseen rear faces remain closed unpainted placeholders, not evidence against the documented original Ming four-door layout. The uppermost ground arch is obscured by the eave; its plain fitted crown and frame/panel thickness remain approximate.",
+        "Ground paint uses only the five declared photographic samples; source exhibition shadows and color remain. No painting or hidden carving is generated or repeated onto unknown faces.",
+        "Base profiles, panel/frame thickness and post sections are visual fits. The partial-SfM transform has depth-dependent base projection disagreement and is not used as a surveyed base fit. Fine cheek relief, unseen parapet/stair-wing paint, exact material identity and original Ming dimensions remain unverified."
+      ]
+    },
+    "F31-L": {
+      "kind": "present-day lighting photographs and video",
+      "files": [
+        {
+          "name": "IMG_20261031_184344.jpg",
+          "sha256": "f9030c42c08659a316a3edc7527cbc4e68668ba48d0d719391da336ed1e4d393"
+        },
+        {
+          "name": "IMG_20261031_184350.jpg",
+          "sha256": "852b717cc2e776b676bd41fa994027a1b7e64c920dd167a7ef666992d5d08b26"
+        },
+        {
+          "name": "VID_20261031_183333.mp4",
+          "sha256": "c294b3a909abec920914975a22c81ade9eb813971df467c175f6f7e6aa27ac02"
+        }
+      ],
+      "supports": [
+        "Glass wings receive brighter light than the recessed central openings",
+        "Colors and patterns vary through the live programme",
+        "Crown and terrace edges catch light independently of the curtain panes"
+      ],
+      "limits": [
+        "Video initially sampled at eight-second intervals; sequence boundaries are approximate",
+        "Original 48-second Web sequence remains an interpretation, not a reproduction",
+        "No on-site audio or projection artwork redistributed"
+      ]
+    },
+    "F31-I": {
+      "kind": "ninth-floor interior field photographs",
+      "files": [
+        {
+          "name": "IMG_20261031_170217.jpg",
+          "sha256": "a6e1e9235cb8147f66c8d680968e17aaf151905513197cafd5bcd76702238f3d"
+        },
+        {
+          "name": "IMG_20261031_170220.jpg",
+          "sha256": "d930681b66e3763069e66ee43dfd5c7af2d97568a7e4546e24b113e1fb9b5762"
+        },
+        {
+          "name": "IMG_20261031_170227.jpg",
+          "sha256": "d0b2b9fcbd9649fbba7569c120f0656ef925fb066f146013bfeeab2a60f900b1"
+        },
+        {
+          "name": "IMG_20261031_170213.jpg",
+          "sha256": "65a52030312daec0d6cefc720b04a80584d2f0980d8c130a57bd504ace79cd62"
+        },
+        {
+          "name": "IMG_20261031_170246.jpg",
+          "sha256": "b75643777efe0dbf3176b89b11eb28917155c574401c9ae8f8441052f0452610"
+        },
+        {
+          "name": "IMG_20261031_170255.jpg",
+          "sha256": "d27929dacd120f9151cf78cee280576fea70f29449fa076922aeda428b708f88"
+        },
+        {
+          "name": "IMG_20261031_170511.jpg",
+          "sha256": "795febdb83021629e23a3269c070e2c1db0725b2cd503fbf492a972f491a9975"
+        }
+      ],
+      "supports": [
+        "Large white seated figure with hands together, a broad layered lotus seat and folded blue/gold display behind it",
+        "Figure and display sit below exposed steel roof framing within the ninth-floor tall space",
+        "Frontal views show a broad lotus seat and lap relative to the upper torso",
+        "Raised paired fingertips with other fingers curled and overlapping; no doctrinal identification of the gesture",
+        "Continuous shoulder drapery, sleeve folds and gathered fabric between the knees",
+        "Frontal and oblique close-ups show a tapered rounded curl cap above a broad hairline, long ear lobes and shallow closed eyelids",
+        "Soft brow arches, nasal wings, closed lips and a rounded chin form continuous white sculpted surfaces",
+        "Lotus close-ups show overlapping courses of broad petals with shallow upper notches and turned edges",
+        "Sleeve folds descend from the wrists toward the waist; the exposed forearms emerge above turned cuffs",
+        "Frontal and oblique lap close-ups show unequal flattened crossing forms above the knees and gathered cloth turning down toward the lotus seat",
+        "170246 and 170255 resolve a broad rounded upper eyelid ending in a shallow closed crease, soft brow arches, nasal wings and unequal upper/lower lip rolls; 170217 provides the oblique relationship",
+        "Two principal mosaic faces folded behind the seated figure, with observed cloud and radiating motifs sampled from authorized user photographs; closed support volumes replace the generic fan lines.",
+        "Chest-level hand placement is guided by fixed 170246/170217 cameras, with 170255 reserved for comparison. Original palm/digit scaffolds are locally unioned into connected closed Web meshes in Blender; see sanctuary-hand-pose.json, sanctuary-hands.mesh.json and scripts/blender/build_baoen_hands.py.",
+        "Draped sleeve volumes have rounded close-fitting wrist returns and a supported rounded rear hip, replacing detached planes and an exposed lower opening.",
+        "Native-resolution frontal/oblique hand crops guide narrower rounded index shafts, the resolved crossing finger and thumb, and six palm cross-sections in sanctuary-hand-shape.json. Wrist insertion volumes overlap the exposed forearms beneath thinner cuff returns; indistinct folded digits are not exposed as decorative loops.",
+        "A chamfered high podium and an angled right return with a recessed doorway are visible in 170217/170246; 170511 adds a close view of the podium finish and jade-glass/cloisonne identification plaque.",
+        "The sanctuary is proportionally placed against the opening-day reported 2.5 m net sculpture and 93.157 m tower dimensions (M9). The source-local carving is retained; tower placement and close-view camera framing are updated together.",
+        "170246/170255 upper-body spans and visible unequal shoulder folds guide sanctuary-robe-shape.json. A wider shoulder envelope and proximal elbow adjustment preserve head, wrist and scene placement. Cuffs hang below the wrist with upper contact and real lower openings; photo-guided solid scaffolds are voxel-integrated in Blender into closed bounded sleeves with inward mirrored returns and split corner normals. See sanctuary-sleeves.mesh.json and scripts/blender/build_baoen_sleeves.py. Depths and hidden support remain visual studies, not scans. Ten manually traced 170246 sleeve troughs guide twelve fixed 3D strips in sanctuary-cloth-shape.json. First-hit depth and normals are regularized along visibly continuous garment paths rather than inheriting prior mesh ribs; skin and missing silhouette pixels are excluded. The same spatial deformation crosses torso/sleeve members and cuff support, replacing the former regular parametric sleeve ribs. Conforming cloth subdivision and diagonal selection resolve curved cells without changing the head chart. Carving width/depth and support remain appearance studies, not recovered dimensions. Visible hanging-hem traces on 170246/170217 fit rolled/sheared ruled sleeve sections; 170255 remains outside that optimizer. Hem guides are checked against the bounded baked mesh in all three cameras. A 0.0006 normalized voxel grid and 15-degree split corners preserve closed 6000-triangle sleeves with inset elliptical sockets and rounded lips. Source cuff traces, frame and fit limits are in sanctuary-robe-shape.json. Narrower apertures do not establish completed likeness or measured wall thickness. The visible170246 shoulder boundaries and170217 unoccluded right contour fit a regularized shoulder volume and tangent-connected neck fairing, with170255 outside that optimizer. Neutral support and existing carving are evaluated separately. Actual emitted contours include monotonic/curvature checks so a low average residual cannot hide shoulder ledges. Source records and fairing controls are in sanctuary-robe-shape.json. Portrait, sleeve mass, fine carving and matched indoor lighting remain incomplete."
+      ],
+      "limits": [
+        "Proportions, orientation and position are visually fitted, not surveyed",
+        "Face, curl arrangement, ear relief and finger joints remain photo-fitted approximations, not a portrait scan",
+        "Unseen rear hair arrangement, robe folds and lotus petal count are simplified",
+        "Only two observed front-face mosaic fragments are sampled; their occluded regions and unobserved backs remain unornamented study surfaces.",
+        "Opening-day reporting identifies jade-glass. The legacy sculptureStone shader describes appearance only; translucency, scattering and the indoor light field are not measured.",
+        "Crossing-foot contours, knee contact and cloth depth are manually fitted; indistinct toe carving and unseen soles are not reconstructed",
+        "Face relief is a continuous fitted surface, not a portrait scan. Eye/nose/lip sections, apparent material and lighting remain approximations; an isolated hard-sun render differs from the photographed indoor illumination. Narrow initial crease candidates were rejected for excessive triangle/smooth-normal disagreement.",
+        "The podium, return, floor datum and doorway are authored proportional volumes, not recovered sparse planes. Only observed 170217/170246 pixels are sampled, with unknown areas left plain; 170511 has no recovered camera. Net-height inclusion of the lotus is not explicit in the report, and this is not a surveyed as-built model.",
+        "Wrist centers are partly occluded and approximate. Torso depth, shoulder/neck transitions and sleeve shapes are photo-guided volume studies; the selected white torso regions contain no recovered sparse points. No measured anatomy, hidden rear cloth detail or matched indoor illumination is established.",
+        "Palm outline traces are manual estimates with about 3px uncertainty at 768px width. A convex fitting proxy does not establish finger anatomy or likeness; actual meshes, novel-angle views and the third comparison-only photo are checked separately. Nails and unresolved carved joint detail are not supplied."
+      ]
+    }
+  },
+  "derivative_permission": {
+    "author": "ShawnSiao",
+    "recorded_at": "2026-11-01",
+    "source": "Explicit photographer authorization in the project conversation",
+    "scope": "Author-shot IMG_20261031 photographs may be cropped into derived textures released with the project, with attribution. Original files remain outside Git.",
+    "individual_asset_licenses": "Record the license and processing recipe for each shipped derivative texture.",
+    "shipped_assets": [
+      {
+        "file": "textures/exhibit-frieze.png",
+        "recipe": "exhibit-frieze-sample.json",
+        "license": "CC-BY-4.0",
+        "author": "ShawnSiao"
+      },
+      {
+        "file": "textures/exhibit-ground.png",
+        "recipe": "exhibit-ground-sample.json",
+        "license": "CC-BY-4.0",
+        "author": "ShawnSiao"
+      },
+      {
+        "file": "textures/exhibit-base.png",
+        "recipe": "exhibit-base-sample.json",
+        "license": "CC-BY-4.0",
+        "author": "ShawnSiao"
+      }
+    ]
+  }
+}

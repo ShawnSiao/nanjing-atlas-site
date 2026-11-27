@@ -1,0 +1,81 @@
+{
+  "orbitTarget": [
+    0.0055917681541473585,
+    0.7410348047889556,
+    -0.0022093522857176973
+  ],
+  "frontEye": [
+    0.09458646776914874,
+    0.38186668705488014,
+    1.5547911259603302
+  ],
+  "obliqueEye": [
+    1.2021381409129521,
+    0.3959633672273531,
+    1.2211304436639168
+  ],
+  "method": "Registered field silhouettes and paired landmarks. Continuous section lofts form the neck, shoulders and torso. An implicit surface joins the turned sleeves, hands and carved seated pose to the retained portrait and lotus.",
+  "surfaceRefinement": "A convex bridge joins the forehead, brow centre and nose root. Rounded upper eyelids meet their lower rims in a shallow carved closure, the lip corners roll into the cheeks and the small brow relief shares the sculpture material. The raised index pads meet above the opening, and the crossing fingers retain their staggered contact.",
+  "foreheadMark": {
+    "ellipse": [
+      -0.019,
+      1.283,
+      0.0068,
+      0.0066
+    ]
+  },
+  "poseReferences": [
+    {
+      "work": "Seated Buddha (sculpture), 1973.85.a",
+      "url": "https://www.clevelandart.org/art/1973.85.a",
+      "use": "Visual reference for folded legs and garment contact; no mesh incorporated."
+    },
+    {
+      "work": "The Great Buddha at Kamakura, Japan, Scan-the-World",
+      "url": "https://doi.org/10.5281/zenodo.20207851",
+      "use": "Front, profile and rear posture comparison only; hand gesture follows the Baoen photographs."
+    },
+    {
+      "work": "Dainichi, Nara National Museum, 1184",
+      "url": "https://emuseum.nich.go.jp/detail?content_base_id=100119&langId=en",
+      "use": "Comparative reference for seated profile and hands at chest. The Baoen gesture and ear landmarks come from the field photographs."
+    },
+    {
+      "work": "Chen Liqun, field photograph 41, Nanjing's rebuilt Baoen Tower",
+      "url": "https://blog.sciencenet.cn/blog-220220-1524768.html",
+      "use": "Independent visual comparison of the actual ninth-floor sculpture. Image not incorporated."
+    }
+  ],
+  "silhouettePhotos": [
+    "IMG_20261031_170246.jpg",
+    "IMG_20261031_170213.jpg",
+    "IMG_20261031_170217.jpg",
+    "IMG_20261031_170220.jpg",
+    "IMG_20261031_170227.jpg"
+  ],
+  "inferredSections": "Occiput and nape, posterior drape from the shoulder to the seated pelvis, occluded ear and ankle surfaces, and the posterior lotus rim",
+  "sourcePhotos": [
+    "IMG_20261031_170246.jpg",
+    "IMG_20261031_170213.jpg"
+  ],
+  "triangles": 366836,
+  "watertightBeforeUVSeams": true,
+  "volume": 0.4728495336964009,
+  "bounds": [
+    [
+      -0.647571115715255,
+      0.12026272651553158,
+      -0.6397819603684136
+    ],
+    [
+      0.6507461944910621,
+      1.5248786659240723,
+      0.6585414571501955
+    ]
+  ],
+  "priorSHA256": "42387236a1c400bb18eed468ddf4c886d27d4997cf8661217b7527aa5a33fa12",
+  "prior": "Retained portrait and lotus, with a separately carved seated pose",
+  "sourceFoot": "Dan Ulrich's CC0-1.0 Foot - Realistic, retargeted using registered field-photo landmarks and fused to the drapery. The field photos constrain the visible ridge and pose; the overhead shape is inferred from the anatomical reference.",
+  "limits": "Posterior, occluded anatomy and fine carving are approximate. Relative geometry, not surveyed scale.",
+  "photoAttribution": "ShawnSiao / CC BY 4.0"
+}

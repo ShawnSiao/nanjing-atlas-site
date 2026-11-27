@@ -3,16 +3,26 @@
   "source": "https://commons.wikimedia.org/wiki/File:大报恩寺遗址公园,_2025-10-24_16.jpg",
   "author": "Siyuwj",
   "captured_at": "2025-10-24",
-  "verified_at": "2026-10-18",
+  "verified_at": "2026-11-01",
   "license": "CC-BY-SA-4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_sha1": "c54ba7035e7b05f1f461cf7c73a66dee5f194751",
   "source_dimensions": [4016, 6016],
-  "source_quad_top_left_clockwise": [[1225, 3206], [1419, 3201], [1399, 3325], [1205, 3307]],
-  "source_mask": [[1245, 3233], [1262, 3218], [1272, 3228], [1277, 3213], [1290, 3207], [1305, 3219], [1323, 3212], [1355, 3224], [1365, 3218], [1416, 3221], [1407, 3263], [1400, 3299], [1388, 3320], [1350, 3314], [1335, 3322], [1314, 3314], [1260, 3307], [1230, 3290], [1224, 3254]],
-  "texture_coverage_uv": [0.02, 0.10, 0.98, 0.43],
+  "source_quad_uv_01_11_10_00": [[1513, 2967], [1308, 2907], [1202, 3326], [1405, 3377]],
+  "uv_orientation": "u=0 inner/tower end, u=1 outer end; v=0 lower edge, v=1 upper edge. Source support corners are perspective-fitted, not surveyed.",
+  "source_masks": [
+    {"id": "lower-colonnade", "polygon": [[1245, 3233], [1262, 3218], [1272, 3228], [1277, 3213], [1290, 3207], [1305, 3219], [1323, 3212], [1355, 3224], [1365, 3218], [1416, 3221], [1407, 3263], [1400, 3299], [1388, 3320], [1350, 3314], [1335, 3322], [1314, 3314], [1260, 3307], [1230, 3290], [1224, 3254]]},
+    {"id": "upper-upstand", "polygon": [[1348, 3116], [1356, 3082], [1364, 3060], [1377, 3051], [1383, 3068], [1382, 3088], [1425, 3098], [1437, 3104], [1447, 3102], [1447, 3127], [1431, 3150], [1414, 3165], [1385, 3164], [1366, 3158], [1338, 3151]]}
+  ],
+  "hardware_masks": [
+    [[1435, 2890], [1427, 2890], [1265, 3342], [1273, 3342]],
+    [[1429, 2890], [1435, 2890], [1327, 3342], [1321, 3342]],
+    [[1340, 3110], [1354, 3112], [1348, 3130], [1335, 3128]],
+    [[1333, 3260], [1346, 3261], [1342, 3282], [1328, 3280]]
+  ],
+  "texture_coverage_uv": [0, 0, 1, 1],
   "dimensions": [512, 512],
   "status": "photo-sampled-study",
-  "modifications": "Projective resampling of one visible architectural image fragment; manual region mask and blue-background matte; transparent elsewhere. No AI fill, redrawn ornament or sharpening.",
-  "limits": "One photographed fragment is reused on floors 1–8 as a material study. Individual wing artwork, elevations, orientation and optical density are not a verified pane schedule. Ninth-floor and inner-wall artwork remain omitted."
+  "modifications": "Projective resampling of the visible lower colonnade and upper upstand on one wing; source-pixel masks and a blue-background matte retain clear openings. Mask the observed sloping hardware, without painting missing image behind it. No AI fill, redrawn ornament or sharpening.",
+  "limits": "One photographed paired layout is reused on floors 1–8 as a material study; the repeated classes also occur in F31-M/164752. Individual wing artwork, elevations, compass orientation, hidden image behind hardware and optical density are not a verified pane schedule. Ninth-floor and inner-wall artwork remain omitted."
 }

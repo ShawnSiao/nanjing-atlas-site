@@ -1,9 +1,9 @@
 {
-  "revision": "blender-modern-7",
-  "verified_at": "2026-10-19",
+  "revision": "field-20261031",
+  "verified_at": "2026-11-02",
   "author": "ShawnSiao",
   "license": "MIT",
-  "precision": "dimensionless architectural study; not a survey or photogrammetric reconstruction",
+  "precision": "Dimensionless photo-assisted proportion study; sparse registration aids the two-face display fit, not a measured survey, dense scan or complete photogrammetric reconstruction",
   "sources": [
     {
       "id": "M1",
@@ -101,17 +101,17 @@
         "visible historical architectural image fragments within modern wings",
         "fired-image regions separated from transparent glass and metal supports"
       ],
-      "verification": "Siyuwj own-work photograph, captured 2025-10-24, CC BY-SA 4.0; original file and license inspected 2026-10-18",
-      "limits": "One lower-wing fragment is reused as a material study, not a verified image for every pane. Source photograph is not bundled; derived texture retains CC BY-SA 4.0."
+      "verification": "Commons imageinfo metadata rechecked 2026-11-01: Siyuwj, CC BY-SA 4.0, SHA-1 c54ba7035e7b05f1f461cf7c73a66dee5f194751. Lower colonnade and upper upstand re-inspected in the original; F31-M/164752 cross-checks the repeated paired classes.",
+      "limits": "One photographed paired layout is reused as a material study, not registered artwork for every pane. Hidden regions masked by hardware remain clear rather than filled. Derived texture retains CC BY-SA 4.0."
     },
     {
       "id": "M8",
-      "url": "https://www.seu.edu.cn/2015/1217/c124a138730/page.htm",
+      "url": "https://news.seu.edu.cn/2015/1217/c5485a138730/page.htm",
       "supports": [
         "outer projecting wings enclosed by ultra-clear glass",
         "inner-side glass etching, hand glazing, firing and laminated assembly"
       ],
-      "verification": "Southeast University republication, 2015-12-17; process paragraph rechecked 2026-10-18",
+      "verification": "Full university-hosted 2015 report fetched and guide-described process paragraph rechecked 2026-11-01; the older www.seu.edu.cn route omits the relevant text.",
       "limits": "Reported process does not establish artwork registration, pane thickness, measured optical constants or the presence of surviving historic physical components between the panes."
     },
     {
@@ -140,6 +140,26 @@
       ],
       "verification": "User-supplied video by Joy的joejoe, title 朋友说我拍的像AI的, duration 09:34; sampled in browser on 2026-10-18 at approximately 02:46, 03:34, 04:47, 05:02 and 07:38. Not a continuous full-video or audio analysis. Re-inspected on 2026-10-19 at approximately 02:47 and in playback from 04:49: dark floor structure, different illumination on glass planes and exposed finial highlights. This revision sampled 04:47 and 05:44 in the browser: dark structure separates illuminated glazing and colored eave imagery; finial reflections stay localized. This was not a continuous full-video review.",
       "limits": "Visual reference only. No programme, historical claim, photo, footage, sound or projection artwork copied."
+    },
+    {
+      "id": "F31",
+      "record": "./field-manifest.json",
+      "supports": [
+        "Stepped roof, open crown rings and pierced drum carrier",
+        "Ninth-floor white seated figure, lotus seat and folded display, simplified from field photographs",
+        "Exhibit-model rectangular balustrades, triangular fascia and rounded tile-end depth"
+      ],
+      "limits": "Photo-fitted proportions; original Ming colors, fine sculpture and artwork are not reconstructed. Reference media remain outside Git."
+    },
+    {
+      "id": "F31-B",
+      "record": "./base-ceramic-sample.json",
+      "supports": [
+        "owner-photographed ceramic fragment colors and diagonal panel divisions",
+        "observed inclined trapezoidal base glazing and pale side stair enclosure"
+      ],
+      "verification": "ShawnSiao field photographs IMG_20261031_155229,164351,164359 inspected 2026-11-02. M1 supplied base detail167397, geometry167402 and exterior167385 cross-check arrival level, eight-to-four structural relationship and side landings.",
+      "limits": "Planar envelope patches, window/stair dimensions and stair plan remain proportional fits. A single ceramic sample is repeated; unseen glazing/door leaf details and exact per-panel placement are unverified. Architect images are reference-only and supply no distributed texture pixels."
     }
   ],
   "implementation": {
@@ -151,16 +171,28 @@
     "web_color_input": "sRGB palette converted once to Linear-sRGB",
     "orientation": "Web Y-up; Blender Z-up; GLB Y-up",
     "normalization": "tower visual height 12; not matching physical elevations",
-    "lighting": "original Baoen gallery reflection panels and era-specific key/fill palettes; illustrative, not site lighting or a sun-position simulation",
+    "lighting": "Modern daylight uses daylight.json for one linear sky gradient and key direction in Web and Blender. The Web sky supplies fill without additional directional/hemisphere sources; Blender traces the sky through the glazing while retaining its original camera background. Original gallery/night environments and historical lighting remain separate. This is photo-guided lighting, not measured HDR, weather, north registration or a recovered sun position; renderer transport and display transforms differ.",
     "web_assets": "procedural mesh and baked PNGs; GLB and blend authoring outputs remain outside source",
     "presentation": "presentation.ts: Baoen-specific composition and light direction; not a template for every Nanjing landmark",
     "ceramic_detail": "separate lapped barrel tiles, modeled eave thickness, beveled white ceramic units, matte recessed joints, deep arch reveals and inset panels; no unverified glass windows or figurative relief",
     "ceramic_finish": "original seamless Blender glaze-pooling color, roughness and micro-normal maps; no photographic texture, invented cracks or arbitrary weathering",
     "modern_detail": "split laminated panes, thin green cut edges, dark contact pads, rectangular clamp plates with washers and caps, short rectangular support bars connected to the frame; per-pane full-height metal mullions removed; construction sizes remain unmeasured study parameters",
-    "modern_enamel": "Licensed M7 photographed architectural image fragment, projectively resampled and masked, in a separate inner laminate on floors 1–8. No invented plants, generic repeating motifs, AI completion or new historical details. Ninth-floor and inner-wall artwork remain omitted.",
+    "modern_enamel": "Licensed M7 lower colonnade and upper upstand, projectively resampled with source-pixel region and hardware masks. Inner-to-outer UV orientation follows the photographed wing and remains continuous across two panel rows. Imagery lies between independent clear glass plies; thickness and gap are study values. No AI completion, sharpening, invented plants or other substitute motif. Ninth-floor art-glass and inner-glazing imagery remain omitted; the separate sanctuary display uses licensed F31-I mosaic samples.",
     "modern_metal": "Dark coated framing, brushed fittings and the satin finial use separate profiles. The finial retains its silhouette and ring detail, uses roughness 0.62 without a multiplying roughness map, weak directional grain and broad finite-source reflections. M6 and V2 inform visible finish only; alloy, roughness and lighting are unmeasured visual approximations.",
-    "modern_glazing": "Clear outer carriers retain angular Web thin-sheet coverage, green edges and a separate specular lobe; roughness is 0.065. The licensed M7 fragment remains on a rougher inner laminate. During the night study the recessed receiver carries the primary Ming elevation; faint light on outer panes avoids duplicate arches on every sheet. Inner folded panels use a common planar registration. Optical constants and pane layout remain approximations.",
-    "night_show": "Original 48-second four-chapter light study; V1 and V2 are visual references only. No site footage, audio or projection artwork is bundled. Nine floors retain eight facade and eight wing-side captures each, resolved through a temporary 2x target into a cached 2048x3456 atlas. RGB preserves study colors; alpha holds roof membership and approximate depth. A bounded depth lookup complements nine new transparent eave-relief meshes generated lazily from the project-owned low-detail historic roofs, excluding bells, walls, base and finial. Existing tile, ridge and soffit geometry is registered inside the modern envelope; corner tips occupy the space between projecting wings. Transformed surface normals and depth testing preserve surface relief and opaque steel occlusion, with view-dependent far-side attenuation. The relief draws before clear glass. It depicts light, not ancient physical fabric in real laminated glass. The ninth-floor wall, wings and roof retain separate height correspondence. Clear carriers preserve independent specular response; inner imagery supplies the primary readable facade. Coated steel, fittings and the satin crown receive physical lights rather than historical image texture. Quintic bottom-up reveal is followed by two gentle visibility exchanges, never fully clearing the Ming image; seconds 43-48 settle into a held 76-percent union. Seeking the final chapter lands on that held frame. Manual brightness remains exact, including zero. Eighteen original lanterns retain deterministic rising and swaying paths. Cached HDR targets feed a single tone mapping. Exit restores original material and camera state; re-entry reuses atlas and eave geometry. Historic base geometry and licensed fired-image fragments are unchanged. All registration, light relief, finish and choreography are artistic studies, not surveyed calibration or historical reconstruction. The original AI-assisted blue/cyan Glass Caustics bitmap remains contemporary light art."
+    "modern_glazing": "Paired clear plies enclose the photographic pigment layer, with separate green cut edges, slender tension rods, collars and end tabs following visible F31-M/M7 relationships. Only the outside faces provide the air/glass optical envelope; internal faces remain transparent geometry. Both renderers retain neutral vertex color for the source image. The tapered wing uses continuous bilinear UVs. Thickness, joints, rod sections, index matching and optical density remain unmeasured. Existing angular thin-sheet coverage and night-projection separation are retained.",
+    "night_show": "Original 48-second four-chapter light study; V1 and V2 are visual references only. No site footage, audio or projection artwork is bundled. Nine floors retain eight facade and eight wing-side captures each, resolved through a temporary 2x target into a cached 2048x3456 atlas. RGB preserves study colors; alpha holds roof membership and approximate depth. A bounded depth lookup complements nine new transparent eave-relief meshes generated lazily from the project-owned low-detail historic roofs, excluding bells, walls, base and finial. Existing tile, ridge and soffit geometry is registered inside the modern envelope; corner tips occupy the space between projecting wings. Transformed surface normals and depth testing preserve surface relief and opaque steel occlusion, with view-dependent far-side attenuation. The relief draws before clear glass. It depicts light, not ancient physical fabric in real laminated glass. The ninth-floor wall, wings and roof retain separate height correspondence. Clear carriers preserve independent specular response; inner imagery supplies the primary readable facade. Coated steel, fittings and the satin crown receive physical lights rather than historical image texture. Quintic bottom-up reveal is followed by two gentle visibility exchanges, never fully clearing the Ming image; seconds 43-48 settle into a held 76-percent union. Seeking the final chapter lands on that held frame. Manual brightness remains exact, including zero. Eighteen original lanterns retain deterministic rising and swaying paths. Cached HDR targets feed a single tone mapping. Exit restores original material and camera state; re-entry reuses atlas and eave geometry. Historic base geometry and licensed fired-image fragments are unchanged. All registration, light relief, finish and choreography are artistic studies, not surveyed calibration or historical reconstruction. The original AI-assisted blue/cyan Glass Caustics bitmap remains contemporary light art.",
+    "laminated_wing_optics": "The projecting wing retains two physical clear plies and the observed paired photographic image. Only the outermost faces supply glass/air reflections. Internal ply faces remain geometry with zero-opacity interfaces; the pigment layer is diffuse and alpha-masked rather than an extra glossy transmissive glass volume. This ideal index-matching approximation is a rendering study, not a measured interlayer composition or refractive-index schedule. Source texture RGB/alpha, pane offsets, frame, metal finishes and product lighting are unchanged.",
+    "inner_glazing": "Sixteen folded panels per lower floor retain the reported two-rotated-square perimeter, now with two physical clear plies and transparent internal interfaces. Clear outside faces keep the inner night-projection receiver. Inner and outer glass use roughness 0.018 after same-camera blur comparisons; this is a photo-fitted optical approximation, not a measured constant. Pane dimensions, ply thickness and internal index matching remain studies. Inner artwork stays omitted: repeated partial-photo candidates did not pass visual review. Existing licensed wing imagery is unchanged.",
+    "sanctuary_lap": "F31-I/170246, 170255 and 170213 guide flattened crossing-foot volumes, broader unequal knee folds and a shorter gathered drape. The knee volume supplies approximate support beneath the foot forms and limits cloth penetration; silhouettes, spacing and contact remain visual fits, not anatomical scanning. The original head, hands, lotus, display and surface profiles are retained. No photographic texture or inferred fine toe carving is added.",
+    "historic_architecture": "F31-H/172843 and 173001, with the 173210 video, guide two stair flights, a flat landing, a real notch in the upper plinth and solid shaped cheeks. The repeated three-lobed opening uses normalized cubic controls and shared moulding sections. The rear arch fan ends at the shoulder instead of overlapping the lower panel; rear faces point toward the opening. Tread counts, widths, depths and curves remain visual fits. Material/light profiles and modern geometry are retained; fine painted motifs and unseen interiors are not supplied.",
+    "historic_ground_double_eaves": "F31-H front and oblique photographs guide separate lower and upper tiled roofs, a closed recessed dark carrier, mouldings and upper-course bells. A notched annular sill supports the ground wall and posts while exposing the inset stair; no repeated green upper-gallery rail or unseen room is supplied. Roof inner/outer radii and elevations remain photo-fitted study controls.",
+    "historic_profile": "historic-study.js separates nine terrace elevations, wall radii and eave elevations. Two registered field photographs guide repeated roof curves and fascia joints; a third similar oblique photograph is held out. Controls are rounded and the ordinary taper smoothed within photographic uncertainty. Slender rails and posts, curved-roof support heights and a taller pavilion cap replace the generic proportional stack. The 12-unit display normalization is retained. Selected visible-edge errors do not prove a surveyed reconstruction or unseen original Ming details.",
+    "historic_crown": "F31-H/172821, 173118 and 173149 guide a green flared cup, tighter spindle-shaped dark ring stack, continuous recessed shaft, smaller exposed needle and taller supporting cap. Nine rings retain the H2 count. Larger radial tessellation is limited to the historic crown. Existing physical material profiles are retained; the green cup uses an existing nonmetallic finish as an appearance approximation, not a verified composition. Fine cup ornament and exact metal/connection sections remain omitted or approximate.",
+    "historic_ground_enclosure": "F31-H/172843 and 172915 supply three individually assigned wall paintings and the front entry panels. The tall front arch, paired field groups, attached corner/entry posts, pale column feet and closed shallow painted boards replace the generic first-floor tile/door repeat. Other sides remain unpainted study carriers; they do not establish original Ming door locations or unseen exhibit backs. Paint retains photographic illumination; carrier thickness, frame sections and obscured upper crown are visual fits. Material profiles, upper geometry and the modern model remain unchanged. Pale bulging column feet are independent stone-appearance volumes supporting both attached corner posts and entry posts; their material identity and dimensions remain unmeasured.",
+    "historic_base": "F31-H/172843, 172857 and 172915 guide one broad parapet board per octagonal face with two recessed registers, round tapered post shafts, waisted collars and low wide-rim domed caps. The entrance gate posts meet the inset upper stair cheeks; solid sloping landing-wing boards connect them to the lower landing posts. Lower cheeks have closed thickness, a rounded top bevel and a fitted shallow undulating silhouette below the post caps. Two observed faces use four separately rectified painted registers; other faces and stair-wing paint stay unpainted. Dimensions, profiles and material identity remain visual fits to a later exhibit; small carved relief is not inferred. Existing partial-SfM registration does not establish measured base dimensions.",
+    "sanctuary_face": "F31-I/170246 and 170255 with oblique 170217 guide continuous upper-lid volume, one shallow closed crease, soft brows, nasal wings and upper/lower lip rolls. The former raised lower-eye outline is reduced. Crease ends and widths retain smooth triangle/normal agreement without changing the head outline, hands, robes, lotus, architecture, surface profiles or lighting. The face remains a photo-fitted appearance study; the isolated hard-sun comparison is not matched indoor lighting. No photo texture, generated face or disabled-shadow diagnostic is used as product geometry.",
+    "roof_glazing": "Existing closed roof leaves retain their geometry. Neutral dielectric interfaces use physical transmission and a clear microfacet finish; color absorption depends on distance through the volume. Shared linear attenuation controls are converted to Cycles coefficients and written explicitly to KHR_materials_volume with normalized model units. Original lights/exposure remain unchanged. Thickness, attenuation and roughness are visual studies, not measured optical constants.",
+    "sanctuary_upper_robe": "F31-I/170246, 170255 and oblique photographs guide the shoulder envelope and hanging cuffs. Ten visible sleeve troughs are traced on 170246 as twelve spatial strips. Depth and normals on the prior proportional source mesh are regularized along uninterrupted photographic paths; skin and missing silhouette pixels are excluded. The same fixed spatial deformation replaces the regular sleeve ribs and carves torso/sleeve members and their inner support, with conforming local subdivision, curved-surface diagonal selection and Blender-integrated closed sleeves using actual split corner normals. The geometry-only lightfield is rebuilt; no photo brightness or new color texture supplies the folds. Existing head, hands, lap, lotus, placement, surface profiles, daylight and historic model are retained. Depths, cuff shape and unseen supports remain approximate visual studies; this is not measured carving, a portrait scan or completed photographic realism. The hanging hems additionally use manual 170246/170217 trajectories, with 170255 reserved from the cuff optimizer. Rolled, spatially sheared ruled sections replace the front-facing bell openings; an inset elliptical socket and rounded return preserve thickness. The public Blender recipe uses a 0.0006 normalized voxel grid, 15-degree corner splits and at most 6000 triangles per sleeve. Wrist and wall checks operate in the actual hem/forearm frames. Fine folds, shoulder volumes, hidden cuff shape and physical thickness remain unmeasured; narrower openings are structural progress only. Three-view visible shoulder envelopes additionally guide unequal centerline offsets and a tapered volume. A single tangent-connected shoulder/neck fairing shapes the neutral support; existing photographic carving is added afterwards, rather than extrapolating moving crease derivatives through the shoulder. Visible monotonic/curvature checks reject ledges hidden by a small mean silhouette error. Full sleeve mass, fine folds and portrait likeness remain unfinished; source cameras and hidden volume are not surveyed."
   },
   "textures": [
     {
@@ -282,14 +314,14 @@
     },
     {
       "file": "textures/artglass-fragment.png",
-      "sha256": "4365dd13ce7a3b62d544d703b7a26ca91c355303d6eae25743a58d5d0da00c0e",
-      "bytes": 88370,
+      "sha256": "47733ff92565b55107a8b748f7f7a97aafc5bd5e496a08a1b186274c06061e17",
+      "bytes": 121941,
       "dimensions": [
         512,
         512
       ],
       "color_space": "sRGB",
-      "origin": "M7 licensed photographic fragment, projective resampling and region/background/hardware masks; see artglass-sample.json",
+      "origin": "M7 licensed paired architectural fragments, perspective resampling with region/sky/hardware masks; see artglass-sample.json",
       "author": "Siyuwj",
       "license": "CC-BY-SA-4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -311,9 +343,76 @@
       "historical_evidence": false,
       "use": "Modern-light transition only, separate from the photographic art-glass layer and model-derived Ming projection",
       "generation_prompt": "Use case: stylized-concept. Asset type: original luminous projection artwork texture for Nanjing Atlas, a digital Baoen glass tower night journey. Generate a flat vertically oriented light-map bitmap, portrait aspect ratio about 2:3, NOT an image of a building and NOT a mockup. Theme: abstract light passing through glazed glass, flowing in layered blue and cyan translucent bands with a little jade green and tiny warm amber glints. Restrained sophisticated nocturnal art direction: deep nearly black navy negative space, broad soft luminous folds, fine caustic filaments within the folds, clear dark gaps and a few isolated gold light specks. Like a slow upward flow of refracted light, not neon outlines, not a full opaque colorful wallpaper. Colors should be distinct and saturated where illuminated; around 55 percent of the texture remains dark to preserve view-through glazing when projected. Broad features visible even on narrow glass panels; avoid dense busy details. All four edges fade almost completely to black for seamless masked projection. Flat artwork filling the image, no perspective, no tower, no architecture, no people, no historic motifs, no dragons, no lettering, no text, no watermark. This is explicitly contemporary original light art, not reconstructed historical decoration. The bitmap will be blended additively over existing three-dimensional glass architecture."
+    },
+    {
+      "file": "textures/exhibit-frieze.png",
+      "sha256": "26961f96f632bf342efb43cc6f3057607fba094570cfc4b9cceffc01371dba83",
+      "bytes": 485729,
+      "dimensions": [
+        1280,
+        256
+      ],
+      "channels": [
+        "baseColor"
+      ],
+      "author": "ShawnSiao",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "exhibit-frieze-sample.json",
+      "generated_by": "scripts/blender/sample_exhibit_frieze.py",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/exhibit-ground.png",
+      "sha256": "bc70a79261199d5705c5076f7ff70183c97d16772be2dac1e952da0f15db0839",
+      "bytes": 2179015,
+      "dimensions": [
+        2560,
+        512
+      ],
+      "color_space": "sRGB",
+      "origin": "ShawnSiao original field photography; perspective-rectified samples",
+      "author": "ShawnSiao",
+      "license": "CC-BY-4.0",
+      "sample_manifest": "exhibit-ground-sample.json",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/exhibit-base.png",
+      "sha256": "322fda8c0ee2b06fc6e46ed0447818c3149bc3a6aab313d02f50fde57fead796",
+      "bytes": 2199177,
+      "dimensions": [
+        2048,
+        768
+      ],
+      "color_space": "sRGB",
+      "origin": "ShawnSiao original field photography; perspective-rectified parapet registers and plinth fields",
+      "author": "ShawnSiao",
+      "license": "CC-BY-4.0",
+      "sample_manifest": "exhibit-base-sample.json",
+      "generated_by": "scripts/blender/sample_exhibit_ground.py",
+      "not_a_scan": true
+    },
+    {
+      "file": "textures/base-ceramic-color.png",
+      "sha256": "6c1a3156ca08c5d8b9ce0f6b94e30861d905dc08ee8bb084139489ce9f93a2ae",
+      "bytes": 136091,
+      "dimensions": [
+        256,
+        256
+      ],
+      "channels": [
+        "baseColor"
+      ],
+      "author": "ShawnSiao",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "base-ceramic-sample.json",
+      "generated_by": "scripts/blender/sample_base_ceramic.py",
+      "not_a_scan": true
     }
   ],
-  "web_rendering": "Clear carriers use angular alpha coverage. The inner image layer uses a licensed RGBA photographic fragment and partial transmission. Blender uses shared material and image data. Values are unmeasured visual studies.",
+  "web_rendering": "Clear outer carrier faces use angular alpha coverage; the index-matched internal ply faces have zero optical coverage. A diffuse masked photographic pigment layer sits between them, with no separate glass-volume transmission or specular lobe. Blender shares geometry, image and material settings. Index matching and optical density remain unmeasured rendering studies.",
   "decoration": {
     "status": "photo-sampled-study",
     "source": "M7",
@@ -328,9 +427,45 @@
       "ninth-floor wing artwork",
       "inner-enclosure artwork"
     ],
-    "reason": "One visible photographed architectural fragment is restored in the laminate. It is reused as a material sample, not asserted as original artwork for each pane.",
+    "reason": "One observed paired architectural-image layout is sampled, including the upper green upstand missing from the former single-fragment material. Reuse on other wings is a declared study, not verified per-pane registration.",
     "reference_photographs_bundled": false,
     "derived_texture_license": "CC-BY-SA-4.0"
   },
-  "night_revision": "layered-union-2026-10-19"
+  "night_revision": "layered-union-2026-10-19",
+  "exhibit_frieze": {
+    "status": "photo-sampled-study",
+    "sourceId": "F31-H",
+    "sample": "exhibit-frieze-sample.json",
+    "geometry": "Curved solid shields with beveled edges; only outward-facing paint uses the atlas",
+    "material": "Matte painted-wood appearance study of the later exhibit model, not original porcelain",
+    "limits": "Five visible motifs repeated, not a per-floor or per-face schedule; no generative completion or inferred relief."
+  },
+  "exhibit_ground": {
+    "status": "photo-sampled-study",
+    "sample": "exhibit-ground-sample.json",
+    "sourceId": "F31-H",
+    "geometry": "Closed shallow boards with separate projecting frames; only their front uses the atlas",
+    "limits": "Three walls and two entry panel groups only. No painting repeated onto unobserved backs; original Ming appearance not established."
+  },
+  "exhibit_base": {
+    "status": "photo-sampled-study",
+    "sample": "exhibit-base-sample.json",
+    "sourceId": "F31-H",
+    "geometry": "Two recessed fields in each closed board; four samples only on faces 0 and 7, with a separate projecting frame",
+    "limits": "Two later-exhibit parapet faces only; no invented paint, generated fill or inferred carving. Oblique photograph softness and exhibition illumination remain. This is not original Ming construction or de-lit albedo."
+  },
+  "sanctuary_mosaic": {
+    "status": "photo-sampled-study",
+    "sourceId": "F31-I",
+    "sample": "sanctuary-mosaic-sample.json",
+    "geometry": "Two mitered closed support panels with separate sampled front faces; real normals, back thickness and a joined fold. Existing plain podium front margin is extended to support the lotus.",
+    "limits": "Only visible authorized photograph pixels; unknown areas and unobserved backs remain plain. No generated ornament, copied statue pixels or relief inferred from image brightness. Phone proportions and material roughness remain studies; podium artwork and doorway/outer-return details are incomplete. Masked front areas use a plain ochre study undercoat from the observed halo color; it is not reconstructed ornament or evidence of unseen color."
+  },
+  "base_ceramic": {
+    "status": "photo-sampled-study",
+    "sourceId": "F31-B",
+    "sample": "base-ceramic-sample.json",
+    "geometry": "Eight closed envelope patches with separately sampled outer faces and plain unverified backs/cut edges, a real trapezoidal opening, closed inclined glass strips, reversing solid stair slabs and first-floor side arrival platforms.",
+    "limits": "The repeated authorized photo patch preserves field illumination; it is not registered per panel or de-lit albedo. No normal/height is inferred from image brightness. Proportions, stair plan and optical constants remain studies; unseen rear glazing and door leaf decoration are not reconstructed."
+  }
 }
